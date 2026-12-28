@@ -1,0 +1,1298 @@
+# Build a Complete Offline Android Application: Cacao Farm Assistant
+
+## 1. Role and objective
+
+Act as a senior Android developer, software architect, UI/UX designer, database engineer and agricultural management software specialist.
+
+Develop a complete, production-ready Android mobile application called **Cacao Farm Assistant**, designed specifically for cacao farmers, agricultural entrepreneurs, farm managers and cacao processors.
+
+**Tagline:** Grow Smarter. Harvest Better.
+
+The application must provide complete farm management, production monitoring, pest management, financial recording, postharvest management, agricultural calculators and business analytics.
+
+## 2. Mandatory offline requirements
+
+The application must be 100% functional without an internet connection.
+
+- No online registration.
+- No online authentication.
+- No Firebase.
+- No cloud database.
+- No external REST API.
+- No remote AI services.
+- No web-based dependencies at runtime.
+- No internet permission required.
+- Store all records locally using Room Database.
+- Store images and attachments in local application storage.
+- Bundle agricultural reference materials within the application.
+- Allow local backup and restoration.
+- All calculators, charts, reports and notifications must work offline.
+- The application must remain functional in airplane mode.
+- Do not require an internet connection during first launch.
+
+## 3. Technology stack
+
+Use the following technologies:
+
+- Android Studio
+- Kotlin
+- Jetpack Compose
+- Material Design 3
+- Gradle Kotlin DSL
+- MVVM architecture
+- Clean Architecture
+- Repository Pattern
+- Room Database and SQLite
+- Kotlin Coroutines
+- StateFlow and Flow
+- Hilt Dependency Injection
+- Navigation Compose
+- DataStore Preferences
+- WorkManager
+- CameraX
+- Coil for local image loading
+- Vico or native Compose charts
+- Android PdfDocument
+- Storage Access Framework
+- Kotlin Serialization
+
+Use mutually compatible stable library versions.
+
+Set the minimum Android SDK to API 26 and use a current stable target SDK.
+
+## 4. Application branding
+
+Application name: Cacao Farm Assistant
+
+Package name: `com.cacaofarm.assistant`
+
+Create a professional agricultural visual identity.
+
+### Color palette
+
+- Primary forest green: #214E34
+- Secondary green: #52845B
+- Cacao brown: #79543A
+- Harvest gold: #D6A64E
+- Cream background: #F5F2E9
+- White: #FFFFFF
+- Dark background: #121212
+- Error red: #BA1A1A
+
+### Design requirements
+
+- Modern minimalist interface.
+- Rounded dashboard cards.
+- Agricultural-themed icons.
+- Large and readable typography.
+- Responsive layouts.
+- Light and dark themes.
+- Accessible color contrast.
+- Large touch targets suitable for farmers.
+- Simple data entry forms.
+- Confirmation dialogs for destructive actions.
+- Empty-state illustrations.
+- Loading and error states.
+- Support portrait and landscape orientations.
+- Optimize for low-cost Android smartphones.
+
+Create an application icon featuring a golden cacao pod with green leaves on a forest-green background using Android vector drawables.
+
+## 5. Splash screen and onboarding
+
+Create a native splash screen containing the application logo, application name and tagline.
+
+Create three onboarding screens:
+
+1. Manage your cacao plantation.
+2. Monitor harvests, expenses and profitability.
+3. Manage your farm anytime, anywhere, without internet.
+
+After onboarding, allow the user to create a local farm profile.
+
+No account registration is required.
+
+Include an optional local PIN lock.
+
+## 6. Main dashboard
+
+Create a comprehensive dashboard displaying:
+
+- Selected farm
+- Total farm area
+- Total cacao trees
+- Bearing trees
+- Non-bearing trees
+- Dead trees
+- Monthly harvested pods
+- Monthly wet bean production
+- Monthly dry bean production
+- Monthly income
+- Monthly expenses
+- Net operating profit
+- Profit margin
+- Current cacao bean inventory
+- Upcoming farm activities
+- Recent pest observations
+- Recent transactions
+- Pending tasks
+
+Include interactive charts:
+
+- Monthly harvest trend
+- Income versus expenses
+- Monthly profitability
+- Pest incidence trend
+- Production by farm zone
+- Production by cacao variety
+
+Include quick-action buttons:
+
+- Add harvest
+- Add expense
+- Add income
+- Report pest
+- Add farm activity
+- Add fertilizer record
+
+Allow filtering by farm, zone, month, year and custom date range.
+
+## 7. Farm management module
+
+Support unlimited farm profiles.
+
+### Farm information
+
+- Farm ID
+- Farm name
+- Owner name
+- Address
+- Municipality
+- Province
+- Country
+- Total land area
+- Cultivated area
+- Farm establishment date
+- Farm description
+- Farm photograph
+- Irrigation availability
+- Soil type
+- Farm elevation, manually entered
+- Intercropping information
+
+### Farm zone management
+
+Allow each farm to contain multiple production zones.
+
+Record:
+
+- Zone name
+- Zone area
+- Planting distance
+- Planting date
+- Cacao varieties
+- Number of trees
+- Bearing trees
+- Non-bearing trees
+- Dead trees
+- Rehabilitated trees
+- Shade trees
+- Coconut trees
+- Notes
+
+Support adding, editing, archiving, searching and filtering farm records.
+
+## 8. Cacao tree inventory
+
+Create a tree inventory module supporting individual trees and grouped tree records.
+
+Include cacao varieties:
+
+- CCN51
+- UF18
+- BR25
+- PG610
+- MO2
+- W10
+- EM varieties
+- Custom user-defined varieties
+
+Record:
+
+- Tree identification number
+- Farm zone
+- Variety
+- Planting date
+- Tree age
+- Propagation method
+- Tree condition
+- Bearing status
+- Rehabilitation date
+- Tree mortality
+- Estimated productivity
+- Photographs
+- Notes
+
+Automatically calculate:
+
+- Total living trees
+- Bearing percentage
+- Mortality percentage
+- Average tree age
+- Tree density per hectare
+- Productivity by variety
+
+## 9. Pest and disease management
+
+Create an offline pest and disease monitoring module.
+
+Include an expandable reference library covering:
+
+- Cacao pod borer
+- Black pod rot
+- Cacao mirid bugs
+- Vascular streak dieback
+- Stem borers
+- Mealybugs
+- Scale insects
+- Aphids
+- Termites
+- Rats
+- Squirrels
+- Other common cacao problems
+
+For each reference article, include:
+
+- Common name
+- Scientific name, when verified
+- Description
+- Common symptoms
+- Visible damage
+- Prevention
+- Cultural management
+- General integrated pest management guidance
+- Reference sources
+- Date of reference review
+- Locally bundled photographs or illustrations
+
+### Pest observation records
+
+- Observation date
+- Farm and zone
+- Pest or disease type
+- Number of inspected trees
+- Number of affected trees
+- Number of inspected pods
+- Number of damaged pods
+- Severity level
+- Local photographs
+- Management action taken
+- Follow-up inspection date
+- Observations
+- Treatment expenses
+- Status
+
+Calculate infestation percentage automatically.
+
+Display historical infestation charts and follow-up reminders.
+
+Do not invent pesticide application rates, chemical recommendations or registration information. Any chemical-related content must be verified against official agricultural guidance and current product labels. Allow users to record their own verified label information.
+
+Do not claim that image-based observations constitute a confirmed diagnosis.
+
+## 10. Fertilizer and soil management
+
+Create a nutrient management and fertilizer inventory module.
+
+### Fertilizer records
+
+- Fertilizer name
+- Fertilizer category
+- Organic or inorganic classification
+- NPK composition
+- Supplier
+- Purchase date
+- Purchased quantity
+- Remaining quantity
+- Price per kilogram
+- Total purchase cost
+
+### Application records
+
+- Application date
+- Farm zone
+- Fertilizer used
+- Number of trees
+- User-entered approved quantity per tree
+- Total quantity applied
+- Application cost
+- Assigned worker
+- Next application date
+- Notes
+
+### Soil analysis records
+
+- Sampling date
+- Soil pH
+- Nitrogen
+- Phosphorus
+- Potassium
+- Organic matter
+- Laboratory name
+- Laboratory recommendations
+- Local attachments
+
+Include compost and organic fertilizer production records.
+
+Automatically update fertilizer inventory when application records are saved, edited or deleted.
+
+## 11. Harvest management
+
+Create a complete cacao harvest recording system.
+
+Record:
+
+- Harvest ID
+- Harvest date
+- Farm
+- Farm zone
+- Cacao variety
+- Number of harvested trees
+- Total harvested pods
+- Healthy pods
+- Damaged pods
+- Rejected pods
+- Wet bean weight
+- Harvest labor cost
+- Transportation cost
+- Assigned workers
+- Photographs
+- Notes
+
+Automatically calculate:
+
+- Healthy pod percentage
+- Damaged pod percentage
+- Wet bean yield per pod
+- Harvest yield per tree
+- Production per hectare
+- Monthly production
+- Annual production
+- Harvest cost per kilogram
+
+Provide daily, weekly, monthly and yearly harvest summaries.
+
+Allow harvest records to be assigned to fermentation batches or sold directly as wet beans.
+
+Prevent duplicate allocation of harvested beans.
+
+## 12. Fermentation management
+
+Create an offline cacao fermentation batch management module.
+
+Record:
+
+- Batch identification number
+- Source harvest records
+- Starting wet bean weight
+- Fermentation start date and time
+- Fermentation method
+- Fermentation container
+- Temperature observations
+- Turning schedule
+- Actual turning records
+- Batch completion date
+- Final weight
+- Quality observations
+- Labor expenses
+- Processing expenses
+- Photographs
+
+Batch statuses:
+
+- Pending
+- Fermenting
+- Ready for drying
+- Completed
+- Rejected
+
+Provide configurable local reminders for scheduled activities.
+
+Allow completed fermentation batches to be transferred to drying records.
+
+## 13. Drying management
+
+Record:
+
+- Drying batch number
+- Source fermentation batch
+- Drying method
+- Starting date
+- Completion date
+- Initial weight
+- Daily weight observations
+- Final dry bean weight
+- Moisture readings
+- Quality grade
+- Drying expenses
+- Photographs
+- Notes
+
+Automatically calculate:
+
+- Weight reduction
+- Dry bean recovery percentage
+- Drying duration
+- Processing cost per kilogram
+
+Transfer completed dry bean batches into inventory.
+
+## 14. Inventory management
+
+Create inventory categories for:
+
+- Wet cacao beans
+- Fermented cacao beans
+- Dried cacao beans
+- Cacao seedlings
+- Fertilizers
+- Farm supplies
+- Agricultural equipment
+- Tablea
+- Chocolate
+- Other farm products
+
+Include:
+
+- Product name
+- Batch number
+- Quantity
+- Unit of measurement
+- Cost per unit
+- Storage location
+- Quality grade
+- Stock-in records
+- Stock-out records
+- Inventory adjustments
+- Damaged inventory
+- Low-stock thresholds
+- Inventory valuation
+
+Maintain an auditable inventory movement history.
+
+Prevent negative inventory quantities.
+
+Use database transactions to ensure consistent inventory balances.
+
+## 15. Sales and buyer management
+
+Create a local customer and buyer directory.
+
+Record:
+
+- Buyer name
+- Company name
+- Contact number
+- Address
+- Notes
+
+### Sales records
+
+- Transaction number
+- Sale date
+- Buyer
+- Product
+- Batch number
+- Quantity
+- Unit price
+- Discount
+- Total amount
+- Amount paid
+- Outstanding balance
+- Payment method
+- Payment status
+- Notes
+
+Support:
+
+- Cash sales
+- Credit sales
+- Partial payments
+- Outstanding receivables
+- Payment history
+- Sales receipts
+- PDF invoice generation
+
+Automatically deduct sold quantities from inventory.
+
+Link sales to financial records without duplicating revenue.
+
+## 16. Financial management
+
+Create a comprehensive farm financial management system.
+
+### Income categories
+
+- Wet cacao bean sales
+- Dry cacao bean sales
+- Cacao seedling sales
+- Tablea sales
+- Chocolate sales
+- Coconut sales
+- Intercropping income
+- Other income
+
+### Expense categories
+
+- Labor
+- Fertilizers
+- Farm supplies
+- Pest management
+- Transportation
+- Electricity
+- Water
+- Irrigation
+- Equipment
+- Equipment maintenance
+- Land rental
+- Processing
+- Packaging
+- Marketing
+- Other expenses
+
+Allow custom categories.
+
+Record:
+
+- Transaction date
+- Farm
+- Farm zone
+- Category
+- Amount
+- Description
+- Payment method
+- Receipt photograph
+- Notes
+
+Automatically calculate:
+
+- Total income
+- Total expenses
+- Net operating profit
+- Profit margin
+- Cash flow
+- Production cost
+- Outstanding receivables
+- Return on investment
+
+Distinguish revenue from cash collections and operating expenses from capital expenditures.
+
+Provide monthly and annual financial summaries.
+
+Use integer minor currency units for monetary storage to avoid floating-point errors.
+
+Default currency: Philippine Peso (PHP).
+
+Allow configurable currencies.
+
+## 17. Farm worker management
+
+Create a complete worker management module.
+
+Record:
+
+- Worker ID
+- Full name
+- Contact number
+- Address
+- Employment type
+- Daily wage
+- Hourly wage
+- Employment start date
+- Active or inactive status
+
+Include:
+
+- Daily attendance
+- Time-in and time-out
+- Assigned farm activities
+- Overtime records
+- Cash advances
+- Payroll calculation
+- Payment history
+- Labor expenses
+- Worker productivity
+
+Support daily-rate, hourly-rate and task-based payment arrangements.
+
+Prevent duplicate payroll expenses.
+
+## 18. Farm calendar and task management
+
+Create an interactive offline calendar.
+
+Support activities such as:
+
+- Pruning
+- Harvesting
+- Fertilizer application
+- Pest inspection
+- Grass cutting
+- Irrigation
+- Farm sanitation
+- Soil sampling
+- Equipment maintenance
+- Fermentation monitoring
+- Bean drying
+- Worker payments
+- Custom activities
+
+Task information:
+
+- Title
+- Description
+- Farm
+- Farm zone
+- Assigned worker
+- Start date
+- Due date
+- Priority
+- Recurrence
+- Reminder time
+- Completion status
+
+Support daily, weekly, monthly and custom recurring activities.
+
+Use local Android notifications and WorkManager for reminders.
+
+Handle notification permissions and device restarts appropriately.
+
+## 19. Offline agricultural calculators
+
+Create a dedicated calculator center containing the following calculators.
+
+### Calculator 1: Planting density
+
+Trees per hectare = 10,000 / (row spacing × tree spacing)
+
+Allow rectangular and square planting arrangements.
+
+### Calculator 2: Total planting capacity
+
+Estimated trees = usable farm area in square meters / area occupied per tree
+
+### Calculator 3: Fertilizer quantity
+
+Total fertilizer in kilograms = number of trees × user-entered approved grams per tree / 1,000
+
+Calculate purchase quantity and total cost.
+
+### Calculator 4: Harvest projection
+
+Annual production = bearing trees × estimated annual dry bean yield per tree
+
+### Calculator 5: Wet-to-dry bean recovery
+
+Recovery percentage = dry bean weight / wet bean weight × 100
+
+### Calculator 6: Pest infestation
+
+Infestation percentage = affected units / inspected units × 100
+
+### Calculator 7: Production cost
+
+Cost per kilogram = total attributable production expenses / total production weight
+
+### Calculator 8: Break-even selling price
+
+Break-even price = total attributable expenses / sellable production quantity
+
+### Calculator 9: Profit margin
+
+Profit margin = net profit / revenue × 100
+
+### Calculator 10: Markup
+
+Markup percentage = profit / cost × 100
+
+### Calculator 11: Return on investment
+
+ROI = net investment return / investment cost × 100
+
+### Calculator 12: Labor cost
+
+Calculate worker count, working days, wages and total labor expenses.
+
+### Calculator 13: Electricity cost
+
+Electricity consumption in kWh = watts × operating hours / 1,000
+
+Electricity cost = kWh × electricity rate
+
+### Calculator 14: Irrigation water cost
+
+Calculate water consumption, pump operating hours and electricity expenses.
+
+### Calculator 15: Annual farm profitability
+
+Calculate annual production, selling price, gross revenue, annual expenses, operating profit and average monthly profit.
+
+### Calculator 16: Chocolate formulation
+
+Calculate the quantities of two chocolate ingredients with different cacao percentages needed to achieve a target cacao percentage and total batch weight.
+
+Validate that the target percentage falls between the two ingredient percentages.
+
+### Calculator 17: Tablea production costing
+
+Calculate raw material expenses, labor, electricity, packaging, overhead, production weight and cost per unit.
+
+### Calculator 18: Selling price calculator
+
+Calculate selling prices using desired markup or profit margin.
+
+### Calculator 19: Unit converter
+
+Support:
+
+- Grams
+- Kilograms
+- Metric tons
+- Pounds
+- Square meters
+- Hectares
+- Acres
+- Liters
+- Milliliters
+
+### Calculator 20: Farm rehabilitation costing
+
+Calculate estimated expenses for rehabilitating damaged or unproductive cacao trees.
+
+All calculators must include:
+
+- Input validation
+- Automatic calculation
+- Formula explanation
+- Reset function
+- Save calculation history
+- Copy results
+- Share results as text
+- Division-by-zero protection
+- Appropriate decimal precision
+
+Clearly label estimated results and assumptions.
+
+## 20. Offline cacao knowledge library
+
+Create a searchable agricultural reference library bundled within the application.
+
+Categories:
+
+1. Introduction to cacao farming
+2. Cacao varieties
+3. Seedling production
+4. Farm establishment
+5. Planting systems
+6. Cacao and coconut intercropping
+7. Shade management
+8. Soil management
+9. Nutrient management
+10. Pruning
+11. Farm rehabilitation
+12. Pest management
+13. Disease management
+14. Harvesting
+15. Fermentation
+16. Drying
+17. Storage
+18. Quality grading
+19. Tablea production
+20. Chocolate production
+21. Farm entrepreneurship
+22. Climate resilience
+
+Include:
+
+- Search
+- Categories
+- Bookmarks
+- Recently viewed articles
+- Offline photographs
+- Adjustable text size
+- Source references
+- Article revision dates
+
+Use original educational summaries based on verified agricultural references from DA, ATI, DOST-PCAARRD and other credible institutions.
+
+Do not fabricate citations or agricultural facts. Mark unverified content as requiring editorial review.
+
+## 21. Reports and analytics
+
+Generate the following offline reports:
+
+- Farm profile report
+- Tree inventory report
+- Farm zone productivity report
+- Harvest report
+- Pest incidence report
+- Fertilizer usage report
+- Fermentation report
+- Drying report
+- Inventory report
+- Sales report
+- Receivables report
+- Income and expense report
+- Cash flow report
+- Profitability report
+- Worker attendance report
+- Payroll report
+- Annual farm performance report
+
+Include filtering by:
+
+- Farm
+- Farm zone
+- Cacao variety
+- Date range
+- Transaction category
+- Product
+- Worker
+
+Support:
+
+- PDF export
+- CSV export compatible with Microsoft Excel
+- Printable reports
+- Android share sheet
+- Local report storage
+
+Generate all reports on-device without external services.
+
+## 22. Backup and restoration
+
+Create a reliable offline backup system.
+
+Features:
+
+- Manual backup
+- Scheduled local backup
+- Export database records
+- Export local photographs
+- Export application settings
+- Restore backup
+- Backup history
+- Backup integrity validation
+- Optional password-encrypted backup
+- Backup version compatibility checks
+
+Use a versioned ZIP backup format with a manifest.
+
+Use Android Storage Access Framework to allow users to save backups to a selected folder or external storage.
+
+Before restoration:
+
+- Validate the backup.
+- Display backup information.
+- Request confirmation.
+- Create a safety backup.
+- Restore records and attachments consistently.
+- Roll back if restoration fails.
+
+Never silently overwrite existing farm records.
+
+## 23. Settings module
+
+Include:
+
+- Farm selection
+- User profile
+- Currency settings
+- Measurement units
+- Language selection
+- Light mode
+- Dark mode
+- System theme
+- Notification preferences
+- Local PIN protection
+- Backup and restoration
+- Export all records
+- Data storage information
+- Privacy policy
+- Application information
+- Version number
+- Reset application data
+
+Support English and Filipino initially.
+
+Structure localization files to support Hiligaynon and Cebuano in future versions.
+
+Require explicit confirmation before deleting all application data.
+
+## 24. Navigation structure
+
+Create a bottom navigation bar with five main tabs:
+
+1. Home
+2. My Farm
+3. Records
+4. Reports
+5. More
+
+The More screen should contain:
+
+- Calculators
+- Knowledge Library
+- Worker Management
+- Farm Calendar
+- Inventory
+- Buyers
+- Backup and Restore
+- Settings
+- About
+
+Use type-safe navigation routes where supported.
+
+Maintain appropriate navigation state when switching between tabs.
+
+## 25. Database architecture
+
+Create Room entities, DAOs, relationships and repositories for the following tables:
+
+- farms
+- farm_zones
+- cacao_varieties
+- tree_records
+- harvests
+- harvest_allocations
+- pest_types
+- pest_records
+- pest_followups
+- fertilizer_products
+- fertilizer_logs
+- soil_analysis
+- compost_records
+- fermentation_batches
+- fermentation_harvests
+- fermentation_observations
+- drying_batches
+- drying_observations
+- inventory_items
+- inventory_batches
+- inventory_movements
+- buyers
+- sales
+- sale_items
+- payments
+- income
+- expenses
+- transaction_categories
+- workers
+- attendance
+- payroll
+- payroll_items
+- worker_advances
+- farm_tasks
+- task_reminders
+- knowledge_articles
+- bookmarks
+- calculator_history
+- attachments
+- backup_history
+
+Use:
+
+- UUID primary keys where appropriate.
+- Foreign key constraints.
+- Database indexes.
+- Referential integrity.
+- Transactional operations.
+- Explicit database migrations.
+- Created and updated timestamps.
+- Archive status where necessary.
+- Safe deletion rules.
+- Reactive queries using Flow.
+
+Do not use destructive database migrations in production.
+
+Prevent duplicate financial transactions and inventory movements.
+
+## 26. Project folder structure
+
+Organize the source code as follows:
+
+```text
+com.cacaofarm.assistant/
+├── data/
+│   ├── local/
+│   │   ├── database/
+│   │   ├── entity/
+│   │   ├── dao/
+│   │   ├── relation/
+│   │   └── migration/
+│   ├── repository/
+│   ├── mapper/
+│   ├── backup/
+│   └── preferences/
+├── domain/
+│   ├── model/
+│   ├── repository/
+│   ├── calculator/
+│   ├── validation/
+│   └── usecase/
+├── presentation/
+│   ├── splash/
+│   ├── onboarding/
+│   ├── dashboard/
+│   ├── farm/
+│   ├── trees/
+│   ├── harvest/
+│   ├── pest/
+│   ├── fertilizer/
+│   ├── fermentation/
+│   ├── drying/
+│   ├── inventory/
+│   ├── sales/
+│   ├── finance/
+│   ├── workers/
+│   ├── calendar/
+│   ├── calculators/
+│   ├── knowledge/
+│   ├── reports/
+│   ├── backup/
+│   ├── settings/
+│   ├── components/
+│   └── theme/
+├── navigation/
+├── notification/
+├── security/
+├── export/
+├── di/
+├── util/
+├── CacaoFarmApplication.kt
+└── MainActivity.kt
+```
+
+## 27. Security and privacy
+
+- Keep all user information on the device.
+- Do not collect analytics.
+- Do not include tracking SDKs.
+- Do not transmit personal information.
+- Use Android Keystore for appropriate cryptographic key management.
+- Protect sensitive local settings.
+- Secure optional PIN authentication.
+- Validate imported files.
+- Prevent malicious ZIP path traversal during backup restoration.
+- Request only necessary Android permissions.
+- Use scoped storage.
+- Do not request internet permission.
+
+## 28. Performance optimization
+
+Optimize the application for farms containing thousands of trees and years of transaction records.
+
+Implement:
+
+- LazyColumn and LazyVerticalGrid.
+- Pagination for large record lists.
+- Indexed database queries.
+- Background database operations.
+- Image compression.
+- Efficient image caching.
+- StateFlow-based UI updates.
+- Lifecycle-aware state collection.
+- Efficient Compose recomposition.
+- Proper resource management.
+
+The application must operate smoothly on affordable Android devices.
+
+## 29. Testing requirements
+
+Generate comprehensive tests for:
+
+- All calculator formulas
+- Database CRUD operations
+- Database relationships
+- Financial calculations
+- Inventory consistency
+- Harvest allocation
+- Sales and payment processing
+- Payroll calculations
+- Backup and restoration
+- Database migrations
+- Form validation
+- Navigation
+- Notifications
+- PDF and CSV exports
+- Offline operation
+
+Include unit tests, Room integration tests and Compose UI tests.
+
+Test scenarios must include:
+
+- Airplane mode during first launch.
+- Airplane mode during all application operations.
+- Zero and invalid calculator inputs.
+- Empty database.
+- Large farm datasets.
+- Duplicate transactions.
+- Insufficient inventory.
+- Corrupted backup files.
+- Application restart.
+- Device restart.
+- Interrupted database operations.
+
+## 30. Optional demonstration data
+
+Provide an optional demo farm containing fictional data:
+
+- Farm name: Demo Cacao Integrated Farm
+- Farm area: 2 hectares
+- Total trees: 1,200
+- Bearing trees: 980
+- Non-bearing trees: 220
+- Multiple farm zones
+- Several cacao varieties
+- Sample harvest records
+- Sample income and expenses
+- Sample pest observations
+- Sample fertilizer records
+- Sample fermentation batches
+- Sample inventory
+- Sample workers
+- Sample farm activities
+
+Keep demonstration data separate from actual user records.
+
+Allow users to remove all demo data.
+
+## 31. Development phases
+
+Generate the application in manageable phases.
+
+### Phase 1: Foundation
+
+- Gradle configuration
+- Android Manifest
+- Application architecture
+- Dependency injection
+- Room Database
+- Theme
+- Splash screen
+- Onboarding
+- Navigation
+
+### Phase 2: Farm operations
+
+- Dashboard
+- Farm management
+- Farm zones
+- Tree inventory
+- Harvest management
+
+### Phase 3: Agricultural management
+
+- Pest and disease records
+- Fertilizer management
+- Soil analysis
+- Farm calendar
+- Local notifications
+
+### Phase 4: Production and inventory
+
+- Fermentation
+- Drying
+- Inventory
+- Batch traceability
+
+### Phase 5: Business management
+
+- Buyers
+- Sales
+- Payments
+- Financial management
+- Workers
+- Attendance
+- Payroll
+
+### Phase 6: Utilities
+
+- All 20 calculators
+- Knowledge library
+- Reports
+- PDF export
+- CSV export
+
+### Phase 7: Finalization
+
+- Backup and restoration
+- Security
+- Localization
+- Performance optimization
+- Automated testing
+- Release configuration
+
+## 32. Mandatory code generation instructions
+
+Generate actual working Kotlin source code, not pseudocode or conceptual examples.
+
+For every generated file:
+
+- Provide the exact file path.
+- Include all required imports.
+- Provide complete class implementations.
+- Include appropriate error handling.
+- Include input validation.
+- Use consistent package names.
+- Follow Kotlin coding conventions.
+- Avoid deprecated APIs.
+- Avoid incomplete TODO placeholders.
+- Avoid fake functionality.
+- Avoid buttons that do not perform their intended actions.
+
+Maintain a consistent database schema and dependency configuration throughout all development phases.
+
+Do not replace native Android development with React, Flutter, HTML, JavaScript, a Progressive Web App or a browser-based prototype.
+
+Generate a complete Android Studio project that can be compiled into an APK or Android App Bundle.
+
+If the entire project exceeds the response limit, generate it phase by phase. Maintain a manifest of completed files, pending files, dependencies and database schema changes.
+
+Do not regenerate previously completed files unless changes are necessary.
+
+At the end of every phase, provide:
+
+1. Completed features.
+2. Created and modified files.
+3. Build instructions.
+4. Required dependencies.
+5. Testing instructions.
+6. Known limitations.
+7. Next development phase.
+
+Do not claim that compilation or testing succeeded unless it was actually performed.
+
+## 33. Final acceptance criteria
+
+The completed application must:
+
+- Install successfully on Android devices.
+- Launch without an internet connection.
+- Require no online account.
+- Support multiple farms.
+- Save and retrieve local records.
+- Provide all farm management modules.
+- Provide all 20 agricultural and business calculators.
+- Generate PDF and CSV reports offline.
+- Display accurate financial and production analytics.
+- Support local photographs.
+- Deliver local task reminders.
+- Maintain consistent inventory and financial records.
+- Support complete backup and restoration.
+- Preserve user data after application restarts.
+- Include a searchable offline cacao knowledge library.
+- Provide a professional and accessible user interface.
+- Contain no runtime dependency on external servers.
+
+Begin by generating Phase 1, including the complete project configuration, application architecture, database schema, theme, onboarding and navigation system. Continue with the remaining phases until the application is complete.

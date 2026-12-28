@@ -1,0 +1,6 @@
+{
+  "name": "Cacao Farm Assistant",
+  "description": "Offline cacao plantation management app with harvest tracking, postharvest batches, pest reference, finance, 20 calculators, knowledge library, reports, and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

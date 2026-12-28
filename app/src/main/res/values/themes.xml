@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CacaoFarmAssistant" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#F5F2E9</item>
+    </style>
+    <style name="Theme.MyApplication" parent="Theme.CacaoFarmAssistant" />
+</resources>
